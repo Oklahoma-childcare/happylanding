@@ -1,0 +1,10 @@
+{
+  "name": "happy-landing-elc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev-server.cjs",
+    "build": "node scripts/build.cjs",
+    "preview": "node scripts/dev-server.cjs --dist"
+  }
+}
